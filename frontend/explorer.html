@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Artifact Explorer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>RPG Artifact Explorer</h1>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./explorer.html" class="active">Artifact Explorer</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="api-config">
+        <label for="apiBase">API Base URL</label>
+        <input id="apiBase" type="text" value="http://127.0.0.1:8000" />
+        <select id="section"></select>
+        <select id="filename"></select>
+        <button id="loadArtifact">Load</button>
+      </section>
+
+      <section id="status" class="status"></section>
+      <pre id="artifactContent" class="json"></pre>
+    </main>
+
+    <script src="./js/explorer.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rpg-backend"
+version = "0.1.0"
+description = "Backend pipeline for RPG dev challenge"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "httpx>=0.27.0",
+  "openpyxl>=3.1.5",
+  "pillow>=10.0.0",
+  "pypdf>=5.4.0",
+  "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+rpg = "rpg_backend.cli.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rpg_backend"]

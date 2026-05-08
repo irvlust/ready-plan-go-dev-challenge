@@ -1,0 +1,509 @@
+{
+  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "records": [
+    {
+      "record_id": "statement:TXN-0103-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 03",
+      "raw_description": "GOOGLE *WORKSPACE",
+      "raw_amount_text": "$8.28",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0103-001 Jan 03 GOOGLE *WORKSPACE $8.28",
+      "metadata": {
+        "txn_id": "TXN-0103-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0106-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 06",
+      "raw_description": "ADOBE *CREATIVE CL",
+      "raw_amount_text": "$74.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0106-001 Jan 06 ADOBE *CREATIVE CL $74.99",
+      "metadata": {
+        "txn_id": "TXN-0106-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0106-001:2",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 06",
+      "raw_description": "ADOBE *CREATIVE CL",
+      "raw_amount_text": "$74.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0106-001 Jan 06 ADOBE *CREATIVE CL $74.99",
+      "metadata": {
+        "txn_id": "TXN-0106-001",
+        "txn_occurrence": 2
+      }
+    },
+    {
+      "record_id": "statement:TXN-0106-002",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 06",
+      "raw_description": "CANVA.COM",
+      "raw_amount_text": "$16.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0106-002 Jan 06 CANVA.COM $16.99",
+      "metadata": {
+        "txn_id": "TXN-0106-002",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0110-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 10",
+      "raw_description": "NETFLIX.COM",
+      "raw_amount_text": "$16.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0110-001 Jan 10 NETFLIX.COM $16.99",
+      "metadata": {
+        "txn_id": "TXN-0110-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0115-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 15",
+      "raw_description": "SHOPIFY* 1234567",
+      "raw_amount_text": "$39.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0115-001 Jan 15 SHOPIFY* 1234567 $39.00",
+      "metadata": {
+        "txn_id": "TXN-0115-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0115-002",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 15",
+      "raw_description": "VRBO COWORKING MTL",
+      "raw_amount_text": "$30.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0115-002 Jan 15 VRBO COWORKING MTL $30.00",
+      "metadata": {
+        "txn_id": "TXN-0115-002",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0118-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 18",
+      "raw_description": "WAYMO BUSINESS *X MONTREAL",
+      "raw_amount_text": "$18.50",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0118-001 Jan 18 WAYMO BUSINESS *X MONTREAL $18.50",
+      "metadata": {
+        "txn_id": "TXN-0118-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0123-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 23",
+      "raw_description": "PETCO #4521",
+      "raw_amount_text": "$47.83",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0123-001 Jan 23 PETCO #4521 $47.83",
+      "metadata": {
+        "txn_id": "TXN-0123-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0125-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 25",
+      "raw_description": "POSTES CANADA",
+      "raw_amount_text": "$14.50",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0125-001 Jan 25 POSTES CANADA $14.50",
+      "metadata": {
+        "txn_id": "TXN-0125-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0128-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 28",
+      "raw_description": "STAPLES #0312",
+      "raw_amount_text": "$45.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0128-001 Jan 28 STAPLES #0312 $45.99",
+      "metadata": {
+        "txn_id": "TXN-0128-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0131-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Jan 31",
+      "raw_description": "AMAZON.CA *OFFICE",
+      "raw_amount_text": "$33.47",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0131-001 Jan 31 AMAZON.CA *OFFICE $33.47",
+      "metadata": {
+        "txn_id": "TXN-0131-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0203-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 03",
+      "raw_description": "GOOGLE *WORKSPACE",
+      "raw_amount_text": "$8.28",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0203-001 Feb 03 GOOGLE *WORKSPACE $8.28",
+      "metadata": {
+        "txn_id": "TXN-0203-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0206-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 06",
+      "raw_description": "ADOBE *CREATIVE CL",
+      "raw_amount_text": "$74.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0206-001 Feb 06 ADOBE *CREATIVE CL $74.99",
+      "metadata": {
+        "txn_id": "TXN-0206-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0206-002",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 06",
+      "raw_description": "CANVA.COM",
+      "raw_amount_text": "$16.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0206-002 Feb 06 CANVA.COM $16.99",
+      "metadata": {
+        "txn_id": "TXN-0206-002",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0210-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 10",
+      "raw_description": "NETFLIX.COM",
+      "raw_amount_text": "$16.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0210-001 Feb 10 NETFLIX.COM $16.99",
+      "metadata": {
+        "txn_id": "TXN-0210-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0210-002",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 10",
+      "raw_description": "VRBO COWORKING MTL",
+      "raw_amount_text": "$25.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0210-002 Feb 10 VRBO COWORKING MTL $25.00",
+      "metadata": {
+        "txn_id": "TXN-0210-002",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0214-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 14",
+      "raw_description": "ADOBE *CREATIVE CL",
+      "raw_amount_text": "\u2013$40.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0214-001 Feb 14 ADOBE *CREATIVE CL \u2013$40.00",
+      "metadata": {
+        "txn_id": "TXN-0214-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0215-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 15",
+      "raw_description": "SHOPIFY* 1234567",
+      "raw_amount_text": "$39.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0215-001 Feb 15 SHOPIFY* 1234567 $39.00",
+      "metadata": {
+        "txn_id": "TXN-0215-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0215-001:2",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 15",
+      "raw_description": "SHOPIFY* 1234567",
+      "raw_amount_text": "$39.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0215-001 Feb 15 SHOPIFY* 1234567 $39.00",
+      "metadata": {
+        "txn_id": "TXN-0215-001",
+        "txn_occurrence": 2
+      }
+    },
+    {
+      "record_id": "statement:TXN-0218-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 18",
+      "raw_description": "LE PETIT DEP REST",
+      "raw_amount_text": "$64.73",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0218-001 Feb 18 LE PETIT DEP REST $64.73",
+      "metadata": {
+        "txn_id": "TXN-0218-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0222-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 22",
+      "raw_description": "AMAZON.CA *OFFICE",
+      "raw_amount_text": "$22.15",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0222-001 Feb 22 AMAZON.CA *OFFICE $22.15",
+      "metadata": {
+        "txn_id": "TXN-0222-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0224-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 24",
+      "raw_description": "SQ *CAFE MYRIADE",
+      "raw_amount_text": "$62.88",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0224-001 Feb 24 SQ *CAFE MYRIADE $62.88",
+      "metadata": {
+        "txn_id": "TXN-0224-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0227-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Feb 27",
+      "raw_description": "POSTES CANADA",
+      "raw_amount_text": "$18.75",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0227-001 Feb 27 POSTES CANADA $18.75",
+      "metadata": {
+        "txn_id": "TXN-0227-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0303-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 03",
+      "raw_description": "GOOGLE *WORKSPACE",
+      "raw_amount_text": "$8.28",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0303-001 Mar 03 GOOGLE *WORKSPACE $8.28",
+      "metadata": {
+        "txn_id": "TXN-0303-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0306-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 06",
+      "raw_description": "ADOBE *CREATIVE CL",
+      "raw_amount_text": "$54.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0306-001 Mar 06 ADOBE *CREATIVE CL $54.99",
+      "metadata": {
+        "txn_id": "TXN-0306-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0306-002",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 06",
+      "raw_description": "CANVA.COM",
+      "raw_amount_text": "$16.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0306-002 Mar 06 CANVA.COM $16.99",
+      "metadata": {
+        "txn_id": "TXN-0306-002",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0310-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 10",
+      "raw_description": "NETFLIX.COM",
+      "raw_amount_text": "$16.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0310-001 Mar 10 NETFLIX.COM $16.99",
+      "metadata": {
+        "txn_id": "TXN-0310-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0310-002",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 10",
+      "raw_description": "VRBO COWORKING MTL",
+      "raw_amount_text": "$35.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0310-002 Mar 10 VRBO COWORKING MTL $35.00",
+      "metadata": {
+        "txn_id": "TXN-0310-002",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0310-002:2",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 10",
+      "raw_description": "VRBO COWORKING MTL",
+      "raw_amount_text": "$35.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0310-002 Mar 10 VRBO COWORKING MTL $35.00",
+      "metadata": {
+        "txn_id": "TXN-0310-002",
+        "txn_occurrence": 2
+      }
+    },
+    {
+      "record_id": "statement:TXN-0312-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 12",
+      "raw_description": "STAPLES #0312",
+      "raw_amount_text": "$32.49",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0312-001 Mar 12 STAPLES #0312 $32.49",
+      "metadata": {
+        "txn_id": "TXN-0312-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0314-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 14",
+      "raw_description": "STAPLES #0312",
+      "raw_amount_text": "\u2013$32.49",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0314-001 Mar 14 STAPLES #0312 \u2013$32.49",
+      "metadata": {
+        "txn_id": "TXN-0314-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0315-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 15",
+      "raw_description": "SHOPIFY* 1234567",
+      "raw_amount_text": "$39.00",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0315-001 Mar 15 SHOPIFY* 1234567 $39.00",
+      "metadata": {
+        "txn_id": "TXN-0315-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0318-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 18",
+      "raw_description": "NAMECHEAP.COM",
+      "raw_amount_text": "$22.99",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0318-001 Mar 18 NAMECHEAP.COM $22.99",
+      "metadata": {
+        "txn_id": "TXN-0318-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0322-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 22",
+      "raw_description": "AMAZON.CA *OFFICE",
+      "raw_amount_text": "$28.90",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0322-001 Mar 22 AMAZON.CA *OFFICE $28.90",
+      "metadata": {
+        "txn_id": "TXN-0322-001",
+        "txn_occurrence": 1
+      }
+    },
+    {
+      "record_id": "statement:TXN-0328-001",
+      "source_type": "card_statement",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+      "raw_date_text": "Mar 28",
+      "raw_description": "POSTES CANADA",
+      "raw_amount_text": "$12.25",
+      "raw_currency": "CAD",
+      "raw_text": "TXN-0328-001 Mar 28 POSTES CANADA $12.25",
+      "metadata": {
+        "txn_id": "TXN-0328-001",
+        "txn_occurrence": 1
+      }
+    }
+  ]
+}

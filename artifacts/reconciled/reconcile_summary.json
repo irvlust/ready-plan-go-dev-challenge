@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-05-08T14:51:46.799091+00:00",
+  "matched_receipts": 0,
+  "expected_refunds_found": 2,
+  "expected_refunds_missing": [],
+  "outstanding_invoices": 2,
+  "duplicate_candidates": 3,
+  "note_assertions": 7,
+  "verification_results": 7
+}

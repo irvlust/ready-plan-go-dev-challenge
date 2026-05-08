@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "records": [
+    {
+      "record_id": "receipt:artsupplies.jpeg",
+      "source_type": "receipt_image",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/artsupplies.jpeg",
+      "raw_date_text": null,
+      "raw_description": "ees",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "ees\n\n:\n\n| ; eel\n\nfree\n\nD\n\n}\n\nva \u00a2\n\u00bb\n\n)\no\ng\n\n* S :\n: :\n\u2014\n|\n\nca aa\n\n2\n\n5\n\nX\n\n",
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "heavy:variant_3",
+        "ocr_quality_score": 1
+      }
+    },
+    {
+      "record_id": "receipt:beg.png",
+      "source_type": "receipt_image",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/beg.png",
+      "raw_date_text": "22/01/2025",
+      "raw_description": "BUREAU EN GROS",
+      "raw_amount_text": "40.80",
+      "raw_currency": "CAD",
+      "raw_text": "BUREAU EN GROS\n\n4901 boul. des Sources\nDollard-des-Ormeaux, QC H8Y 3C4\nTel: (514) 685-4220\n\nDate: 22/01/2025\nHeure: 14:33\nCaisse: 03\nImpression couleur A3 x12 $30.00\n\nPapier cartonn\u00e9 8.5x11 (pqt) $5.49\n\nSous-total $35.49\nTPS (5%) $1.77\nTVQ (9.975%) $3.54\nTOTAL $40.80\nCOMPTANT $50.00\nMonnaie $9.20\n\nTrans #: 20250122-0312-0947\n\nMerci de votre visite!\nbureauengros.com\nEchanges et remboursements dans les 30 jours\n\navec recu original\n",
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "light",
+        "ocr_quality_score": 6
+      }
+    },
+    {
+      "record_id": "receipt:chat_gpt.jpg",
+      "source_type": "receipt_image",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/chat_gpt.jpg",
+      "raw_date_text": null,
+      "raw_description": "chat_gpt",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": null,
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "heavy:variant_1",
+        "ocr_quality_score": 0
+      }
+    },
+    {
+      "record_id": "receipt:parking.jpeg",
+      "source_type": "receipt_image",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/parking.jpeg",
+      "raw_date_text": "05/02/2025",
+      "raw_description": "**STATIONNEMENT CENTRAL**",
+      "raw_amount_text": "12.00",
+      "raw_currency": "CAD",
+      "raw_text": "**STATIONNEMENT CENTRAL**\n1455 rue Guy, Montreal\n\nEntr\u00e9e: 05/02/2025 09:15 \\ Sortie:\n05/02/2025 11:42 | Dur\u00e9e: 2h 27min\n\n*KTOTAL: $12.00\u00a5*\nPAY\u00e9: COMPTANT\n\n",
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "light",
+        "ocr_quality_score": 4
+      }
+    },
+    {
+      "record_id": "receipt:pharmacy.png",
+      "source_type": "receipt_image",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/pharmacy.png",
+      "raw_date_text": "20/03/2025",
+      "raw_description": "JEAN COUTU",
+      "raw_amount_text": "14.94",
+      "raw_currency": "CAD",
+      "raw_text": "JEAN COUTU\nPharmacie Martin Leduc, pharmacien\n3487 rue Sherbrooke E.\nMontr\u00e9al, QC H1W 1C5\nTel: (514) 527-8841\n\nDate: 20/03/2025\nHeure: 11:07\nCaisse: 02\nPapier imprimante HP A4 $12.99\n\n500 feuilles\n\nSous-total $12.99\nTPS (5%) $0.65\nTVQ (9.975%) $1.30\nTOTAL $14.94\nCOMPTANT $15.00\nMonnaie $0.06\n\nTrans #: 20250320-0217-1438\n\nMerci et bonne journ\u00e9e!\njeancoutu.com\n\nConservez votre regu pour \u00e9change\n",
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "light",
+        "ocr_quality_score": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,1462 @@
+{
+  "records": [
+    {
+      "record_id": "statement:TXN-0103-001",
+      "event_date": "2025-01-03",
+      "description": "GOOGLE *WORKSPACE",
+      "amount": {
+        "currency": "CAD",
+        "value": "8.28"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0103-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0103-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 03",
+        "raw_amount_text": "$8.28",
+        "raw_description": "GOOGLE *WORKSPACE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0106-001",
+      "event_date": "2025-01-06",
+      "description": "ADOBE *CREATIVE CL",
+      "amount": {
+        "currency": "CAD",
+        "value": "74.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0106-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0106-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 06",
+        "raw_amount_text": "$74.99",
+        "raw_description": "ADOBE *CREATIVE CL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0106-001:2",
+      "event_date": "2025-01-06",
+      "description": "ADOBE *CREATIVE CL",
+      "amount": {
+        "currency": "CAD",
+        "value": "74.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0106-001:2"
+      },
+      "metadata": {
+        "txn_id": "TXN-0106-001",
+        "txn_occurrence": 2,
+        "raw_date_text": "Jan 06",
+        "raw_amount_text": "$74.99",
+        "raw_description": "ADOBE *CREATIVE CL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0106-002",
+      "event_date": "2025-01-06",
+      "description": "CANVA.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "16.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0106-002"
+      },
+      "metadata": {
+        "txn_id": "TXN-0106-002",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 06",
+        "raw_amount_text": "$16.99",
+        "raw_description": "CANVA.COM",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0110-001",
+      "event_date": "2025-01-10",
+      "description": "NETFLIX.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "16.99"
+      },
+      "direction": "expense",
+      "classification": "personal",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0110-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0110-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 10",
+        "raw_amount_text": "$16.99",
+        "raw_description": "NETFLIX.COM",
+        "classifier": {
+          "policy": "notes_override",
+          "reasons": [
+            "notes_personal:NETFLIX.COM"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0115-001",
+      "event_date": "2025-01-15",
+      "description": "SHOPIFY* 1234567",
+      "amount": {
+        "currency": "CAD",
+        "value": "39.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0115-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0115-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 15",
+        "raw_amount_text": "$39.00",
+        "raw_description": "SHOPIFY* 1234567",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0115-002",
+      "event_date": "2025-01-15",
+      "description": "VRBO COWORKING MTL",
+      "amount": {
+        "currency": "CAD",
+        "value": "30.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0115-002"
+      },
+      "metadata": {
+        "txn_id": "TXN-0115-002",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 15",
+        "raw_amount_text": "$30.00",
+        "raw_description": "VRBO COWORKING MTL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0118-001",
+      "event_date": "2025-01-18",
+      "description": "WAYMO BUSINESS *X MONTREAL",
+      "amount": {
+        "currency": "CAD",
+        "value": "18.50"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0118-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0118-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 18",
+        "raw_amount_text": "$18.50",
+        "raw_description": "WAYMO BUSINESS *X MONTREAL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0123-001",
+      "event_date": "2025-01-23",
+      "description": "PETCO #4521",
+      "amount": {
+        "currency": "CAD",
+        "value": "47.83"
+      },
+      "direction": "expense",
+      "classification": "personal",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0123-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0123-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 23",
+        "raw_amount_text": "$47.83",
+        "raw_description": "PETCO #4521",
+        "classifier": {
+          "policy": "notes_override",
+          "reasons": [
+            "notes_personal:PETCO #4521"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0125-001",
+      "event_date": "2025-01-25",
+      "description": "POSTES CANADA",
+      "amount": {
+        "currency": "CAD",
+        "value": "14.50"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0125-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0125-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 25",
+        "raw_amount_text": "$14.50",
+        "raw_description": "POSTES CANADA",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0128-001",
+      "event_date": "2025-01-28",
+      "description": "STAPLES #0312",
+      "amount": {
+        "currency": "CAD",
+        "value": "45.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0128-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0128-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 28",
+        "raw_amount_text": "$45.99",
+        "raw_description": "STAPLES #0312",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0131-001",
+      "event_date": "2025-01-31",
+      "description": "AMAZON.CA *OFFICE",
+      "amount": {
+        "currency": "CAD",
+        "value": "33.47"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0131-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0131-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Jan 31",
+        "raw_amount_text": "$33.47",
+        "raw_description": "AMAZON.CA *OFFICE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0203-001",
+      "event_date": "2025-02-03",
+      "description": "GOOGLE *WORKSPACE",
+      "amount": {
+        "currency": "CAD",
+        "value": "8.28"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0203-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0203-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 03",
+        "raw_amount_text": "$8.28",
+        "raw_description": "GOOGLE *WORKSPACE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0206-001",
+      "event_date": "2025-02-06",
+      "description": "ADOBE *CREATIVE CL",
+      "amount": {
+        "currency": "CAD",
+        "value": "74.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0206-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0206-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 06",
+        "raw_amount_text": "$74.99",
+        "raw_description": "ADOBE *CREATIVE CL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0206-002",
+      "event_date": "2025-02-06",
+      "description": "CANVA.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "16.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0206-002"
+      },
+      "metadata": {
+        "txn_id": "TXN-0206-002",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 06",
+        "raw_amount_text": "$16.99",
+        "raw_description": "CANVA.COM",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0210-001",
+      "event_date": "2025-02-10",
+      "description": "NETFLIX.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "16.99"
+      },
+      "direction": "expense",
+      "classification": "personal",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0210-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0210-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 10",
+        "raw_amount_text": "$16.99",
+        "raw_description": "NETFLIX.COM",
+        "classifier": {
+          "policy": "notes_override",
+          "reasons": [
+            "notes_personal:NETFLIX.COM"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0210-002",
+      "event_date": "2025-02-10",
+      "description": "VRBO COWORKING MTL",
+      "amount": {
+        "currency": "CAD",
+        "value": "25.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0210-002"
+      },
+      "metadata": {
+        "txn_id": "TXN-0210-002",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 10",
+        "raw_amount_text": "$25.00",
+        "raw_description": "VRBO COWORKING MTL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0214-001",
+      "event_date": "2025-02-14",
+      "description": "ADOBE *CREATIVE CL",
+      "amount": {
+        "currency": "CAD",
+        "value": "-40.00"
+      },
+      "direction": "refund",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0214-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0214-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 14",
+        "raw_amount_text": "\u2013$40.00",
+        "raw_description": "ADOBE *CREATIVE CL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0215-001",
+      "event_date": "2025-02-15",
+      "description": "SHOPIFY* 1234567",
+      "amount": {
+        "currency": "CAD",
+        "value": "39.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0215-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0215-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 15",
+        "raw_amount_text": "$39.00",
+        "raw_description": "SHOPIFY* 1234567",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0215-001:2",
+      "event_date": "2025-02-15",
+      "description": "SHOPIFY* 1234567",
+      "amount": {
+        "currency": "CAD",
+        "value": "39.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0215-001:2"
+      },
+      "metadata": {
+        "txn_id": "TXN-0215-001",
+        "txn_occurrence": 2,
+        "raw_date_text": "Feb 15",
+        "raw_amount_text": "$39.00",
+        "raw_description": "SHOPIFY* 1234567",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0218-001",
+      "event_date": "2025-02-18",
+      "description": "LE PETIT DEP REST",
+      "amount": {
+        "currency": "CAD",
+        "value": "64.73"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0218-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0218-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 18",
+        "raw_amount_text": "$64.73",
+        "raw_description": "LE PETIT DEP REST",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0222-001",
+      "event_date": "2025-02-22",
+      "description": "AMAZON.CA *OFFICE",
+      "amount": {
+        "currency": "CAD",
+        "value": "22.15"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0222-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0222-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 22",
+        "raw_amount_text": "$22.15",
+        "raw_description": "AMAZON.CA *OFFICE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0224-001",
+      "event_date": "2025-02-24",
+      "description": "SQ *CAFE MYRIADE",
+      "amount": {
+        "currency": "CAD",
+        "value": "62.88"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0224-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0224-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 24",
+        "raw_amount_text": "$62.88",
+        "raw_description": "SQ *CAFE MYRIADE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0227-001",
+      "event_date": "2025-02-27",
+      "description": "POSTES CANADA",
+      "amount": {
+        "currency": "CAD",
+        "value": "18.75"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0227-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0227-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Feb 27",
+        "raw_amount_text": "$18.75",
+        "raw_description": "POSTES CANADA",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0303-001",
+      "event_date": "2025-03-03",
+      "description": "GOOGLE *WORKSPACE",
+      "amount": {
+        "currency": "CAD",
+        "value": "8.28"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0303-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0303-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 03",
+        "raw_amount_text": "$8.28",
+        "raw_description": "GOOGLE *WORKSPACE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0306-001",
+      "event_date": "2025-03-06",
+      "description": "ADOBE *CREATIVE CL",
+      "amount": {
+        "currency": "CAD",
+        "value": "54.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0306-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0306-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 06",
+        "raw_amount_text": "$54.99",
+        "raw_description": "ADOBE *CREATIVE CL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0306-002",
+      "event_date": "2025-03-06",
+      "description": "CANVA.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "16.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0306-002"
+      },
+      "metadata": {
+        "txn_id": "TXN-0306-002",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 06",
+        "raw_amount_text": "$16.99",
+        "raw_description": "CANVA.COM",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0310-001",
+      "event_date": "2025-03-10",
+      "description": "NETFLIX.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "16.99"
+      },
+      "direction": "expense",
+      "classification": "personal",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0310-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0310-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 10",
+        "raw_amount_text": "$16.99",
+        "raw_description": "NETFLIX.COM",
+        "classifier": {
+          "policy": "notes_override",
+          "reasons": [
+            "notes_personal:NETFLIX.COM"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0310-002",
+      "event_date": "2025-03-10",
+      "description": "VRBO COWORKING MTL",
+      "amount": {
+        "currency": "CAD",
+        "value": "35.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0310-002"
+      },
+      "metadata": {
+        "txn_id": "TXN-0310-002",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 10",
+        "raw_amount_text": "$35.00",
+        "raw_description": "VRBO COWORKING MTL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0310-002:2",
+      "event_date": "2025-03-10",
+      "description": "VRBO COWORKING MTL",
+      "amount": {
+        "currency": "CAD",
+        "value": "35.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0310-002:2"
+      },
+      "metadata": {
+        "txn_id": "TXN-0310-002",
+        "txn_occurrence": 2,
+        "raw_date_text": "Mar 10",
+        "raw_amount_text": "$35.00",
+        "raw_description": "VRBO COWORKING MTL",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0312-001",
+      "event_date": "2025-03-12",
+      "description": "STAPLES #0312",
+      "amount": {
+        "currency": "CAD",
+        "value": "32.49"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0312-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0312-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 12",
+        "raw_amount_text": "$32.49",
+        "raw_description": "STAPLES #0312",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0314-001",
+      "event_date": "2025-03-14",
+      "description": "STAPLES #0312",
+      "amount": {
+        "currency": "CAD",
+        "value": "-32.49"
+      },
+      "direction": "refund",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0314-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0314-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 14",
+        "raw_amount_text": "\u2013$32.49",
+        "raw_description": "STAPLES #0312",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0315-001",
+      "event_date": "2025-03-15",
+      "description": "SHOPIFY* 1234567",
+      "amount": {
+        "currency": "CAD",
+        "value": "39.00"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0315-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0315-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 15",
+        "raw_amount_text": "$39.00",
+        "raw_description": "SHOPIFY* 1234567",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0318-001",
+      "event_date": "2025-03-18",
+      "description": "NAMECHEAP.COM",
+      "amount": {
+        "currency": "CAD",
+        "value": "22.99"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0318-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0318-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 18",
+        "raw_amount_text": "$22.99",
+        "raw_description": "NAMECHEAP.COM",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0322-001",
+      "event_date": "2025-03-22",
+      "description": "AMAZON.CA *OFFICE",
+      "amount": {
+        "currency": "CAD",
+        "value": "28.90"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0322-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0322-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 22",
+        "raw_amount_text": "$28.90",
+        "raw_description": "AMAZON.CA *OFFICE",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "statement:TXN-0328-001",
+      "event_date": "2025-03-28",
+      "description": "POSTES CANADA",
+      "amount": {
+        "currency": "CAD",
+        "value": "12.25"
+      },
+      "direction": "expense",
+      "classification": "business",
+      "confidence": 0.9,
+      "provenance": {
+        "source_type": "card_statement",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_record_id": "statement:TXN-0328-001"
+      },
+      "metadata": {
+        "txn_id": "TXN-0328-001",
+        "txn_occurrence": 1,
+        "raw_date_text": "Mar 28",
+        "raw_amount_text": "$12.25",
+        "raw_description": "POSTES CANADA",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "transaction_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:2",
+      "event_date": "2025-01-05",
+      "description": "BRIGHTPATH MARKETING | SOCIAL MEDIA GRAPHICS -- JANUARY",
+      "amount": {
+        "currency": "CAD",
+        "value": "3500.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:2"
+      },
+      "metadata": {
+        "client": "BrightPath Marketing",
+        "description": "Social media graphics -- January",
+        "date_paid_text": "Jan 18, 25",
+        "raw_date_text": "1/5/2025",
+        "raw_amount_text": "3500.0",
+        "raw_description": "BrightPath Marketing | Social media graphics -- January",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:3",
+      "event_date": "2025-01-12",
+      "description": "NONNA'S KITCHEN | MENU REDESIGN -- FIRST INSTALLMENT",
+      "amount": {
+        "currency": "CAD",
+        "value": "600.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:3"
+      },
+      "metadata": {
+        "client": "Nonna's Kitchen",
+        "description": "Menu redesign -- first installment",
+        "date_paid_text": "Jan 30 2025",
+        "raw_date_text": "1/12/2025",
+        "raw_amount_text": "600.0",
+        "raw_description": "Nonna's Kitchen | Menu redesign -- first installment",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:4",
+      "event_date": "2025-02-03",
+      "description": "BRIGHTPATH MARKETING | SOCIAL MEDIA GRAPHICS -- FEB",
+      "amount": {
+        "currency": "CAD",
+        "value": "3500.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:4"
+      },
+      "metadata": {
+        "client": "BrightPath Marketing",
+        "description": "Social media graphics -- Feb",
+        "date_paid_text": "February 15, 2025",
+        "raw_date_text": "2/3/2025",
+        "raw_amount_text": "3500.0",
+        "raw_description": "BrightPath Marketing | Social media graphics -- Feb",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:5",
+      "event_date": "2025-02-14",
+      "description": "NONNA'S KITCHEN | MENU REDESIGN -- FINAL INSTALLMENT",
+      "amount": {
+        "currency": "CAD",
+        "value": "600.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:5"
+      },
+      "metadata": {
+        "client": "Nonna's Kitchen",
+        "description": "Menu redesign -- final installment",
+        "date_paid_text": "Mar 1, 2025",
+        "raw_date_text": "2/14/2025",
+        "raw_amount_text": "600.0",
+        "raw_description": "Nonna's Kitchen | Menu redesign -- final installment",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:6",
+      "event_date": "2025-02-20",
+      "description": "GREENLOOP TECHNOLOGIES | LANDING PAGE REDESIGN -- MILESTONE 1",
+      "amount": {
+        "currency": "CAD",
+        "value": "1750.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:6"
+      },
+      "metadata": {
+        "client": "GreenLoop Technologies",
+        "description": "Landing page redesign -- milestone 1",
+        "date_paid_text": "Mar 5, 2025",
+        "raw_date_text": "2/20/2025",
+        "raw_amount_text": "1750.0",
+        "raw_description": "GreenLoop Technologies | Landing page redesign -- milestone 1",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:7",
+      "event_date": "2025-03-04",
+      "description": "BRIGHTPATH MARKETING | SOCIAL MEDIA GRAPHICS -- MARCH",
+      "amount": {
+        "currency": "CAD",
+        "value": "3500.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:7"
+      },
+      "metadata": {
+        "client": "BrightPath Marketing",
+        "description": "Social media graphics -- March",
+        "date_paid_text": "Mar 17, 2025",
+        "raw_date_text": "3/4/2025",
+        "raw_amount_text": "3500.0",
+        "raw_description": "BrightPath Marketing | Social media graphics -- March",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:8",
+      "event_date": "2025-03-18",
+      "description": "BLOOM & CO | LOGO DESIGN",
+      "amount": {
+        "currency": "CAD",
+        "value": "800.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:8"
+      },
+      "metadata": {
+        "client": "Bloom & Co",
+        "description": "Logo design",
+        "date_paid_text": "Mar 28 - 2025",
+        "raw_date_text": "3/18/25",
+        "raw_amount_text": "800.0",
+        "raw_description": "Bloom & Co | Logo design",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:9",
+      "event_date": "2025-03-15",
+      "description": "GREENLOOP TECHNOLOGIES | LANDING PAGE REDESIGN -- MILESTONE 2",
+      "amount": {
+        "currency": "CAD",
+        "value": "1750.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:9"
+      },
+      "metadata": {
+        "client": "GreenLoop Technologies",
+        "description": "Landing page redesign -- milestone 2",
+        "date_paid_text": null,
+        "raw_date_text": "3/15/25",
+        "raw_amount_text": "1750.0",
+        "raw_description": "GreenLoop Technologies | Landing page redesign -- milestone 2",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "invoice:row:10",
+      "event_date": "2025-03-22",
+      "description": "ATELIER NOMADE | BRAND IDENTITY PACKAGE",
+      "amount": {
+        "currency": "CAD",
+        "value": "1500.0"
+      },
+      "direction": "income",
+      "classification": "business",
+      "confidence": 0.98,
+      "provenance": {
+        "source_type": "invoice_spreadsheet",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+        "source_record_id": "invoice:row:10"
+      },
+      "metadata": {
+        "client": "Atelier Nomade",
+        "description": "Brand identity package",
+        "date_paid_text": null,
+        "raw_date_text": "3/22/25",
+        "raw_amount_text": "1500.0",
+        "raw_description": "Atelier Nomade | Brand identity package",
+        "classifier": {
+          "policy": "source_default",
+          "reasons": [
+            "invoice_default_business"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "receipt:beg.png",
+      "event_date": "2025-01-22",
+      "description": "BUREAU EN GROS",
+      "amount": {
+        "currency": "CAD",
+        "value": "40.80"
+      },
+      "direction": "expense",
+      "classification": "needs_review",
+      "confidence": 0.8,
+      "provenance": {
+        "source_type": "receipt_image",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/beg.png",
+        "source_record_id": "receipt:beg.png"
+      },
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "light",
+        "ocr_quality_score": 6,
+        "raw_date_text": "22/01/2025",
+        "raw_amount_text": "40.80",
+        "raw_description": "BUREAU EN GROS",
+        "classifier": {
+          "policy": "ocr_review",
+          "reasons": [
+            "ocr_error"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "receipt:parking.jpeg",
+      "event_date": "2025-05-02",
+      "description": "**STATIONNEMENT CENTRAL**",
+      "amount": {
+        "currency": "CAD",
+        "value": "12.00"
+      },
+      "direction": "expense",
+      "classification": "needs_review",
+      "confidence": 0.8,
+      "provenance": {
+        "source_type": "receipt_image",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/parking.jpeg",
+        "source_record_id": "receipt:parking.jpeg"
+      },
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "light",
+        "ocr_quality_score": 4,
+        "raw_date_text": "05/02/2025",
+        "raw_amount_text": "12.00",
+        "raw_description": "**STATIONNEMENT CENTRAL**",
+        "classifier": {
+          "policy": "ocr_review",
+          "reasons": [
+            "ocr_error"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "receipt:pharmacy.png",
+      "event_date": "2025-03-20",
+      "description": "JEAN COUTU",
+      "amount": {
+        "currency": "CAD",
+        "value": "14.94"
+      },
+      "direction": "expense",
+      "classification": "needs_review",
+      "confidence": 0.8,
+      "provenance": {
+        "source_type": "receipt_image",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/pharmacy.png",
+        "source_record_id": "receipt:pharmacy.png"
+      },
+      "metadata": {
+        "ocr_engine": "tesseract",
+        "ocr_ok": true,
+        "ocr_error": null,
+        "ocr_pass": "light",
+        "ocr_quality_score": 6,
+        "raw_date_text": "20/03/2025",
+        "raw_amount_text": "14.94",
+        "raw_description": "JEAN COUTU",
+        "classifier": {
+          "policy": "ocr_review",
+          "reasons": [
+            "ocr_error"
+          ]
+        }
+      }
+    }
+  ]
+}

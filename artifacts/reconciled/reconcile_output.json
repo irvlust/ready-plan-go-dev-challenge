@@ -1,0 +1,245 @@
+{
+  "matched_receipts": [],
+  "expected_refunds_found": [
+    {
+      "merchant": "ADOBE *CREATIVE CL",
+      "record_id": "statement:TXN-0214-001"
+    },
+    {
+      "merchant": "STAPLES #0312",
+      "record_id": "statement:TXN-0314-001"
+    }
+  ],
+  "expected_refunds_missing": [],
+  "outstanding_invoices": [
+    {
+      "record_id": "invoice:row:9",
+      "description": "GREENLOOP TECHNOLOGIES | LANDING PAGE REDESIGN -- MILESTONE 2",
+      "amount": "1750.0",
+      "date_sent": "2025-03-15"
+    },
+    {
+      "record_id": "invoice:row:10",
+      "description": "ATELIER NOMADE | BRAND IDENTITY PACKAGE",
+      "amount": "1500.0",
+      "date_sent": "2025-03-22"
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "record_a": "statement:TXN-0106-001",
+      "record_b": "statement:TXN-0106-001:2",
+      "key": [
+        "ADOBE *CREATIVE CL",
+        "74.99",
+        "2025-01-06"
+      ]
+    },
+    {
+      "record_a": "statement:TXN-0215-001",
+      "record_b": "statement:TXN-0215-001:2",
+      "key": [
+        "SHOPIFY* 1234567",
+        "39.00",
+        "2025-02-15"
+      ]
+    },
+    {
+      "record_a": "statement:TXN-0310-002",
+      "record_b": "statement:TXN-0310-002:2",
+      "key": [
+        "VRBO COWORKING MTL",
+        "35.00",
+        "2025-03-10"
+      ]
+    }
+  ],
+  "note_assertions": [
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:3",
+      "line_number": 3,
+      "tag": "todo",
+      "merchant": null,
+      "client": "GREENLOOP TECHNOLOGIES",
+      "status": "outstanding",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "[todo] greenloop still hasn't paid invoice 2 \u2014 follow up"
+    },
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:4",
+      "line_number": 4,
+      "tag": "todo",
+      "merchant": null,
+      "client": "ATELIER NOMADE",
+      "status": "outstanding",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "[todo] atelier nomade invoice still outstanding \u2014 they said early may.."
+    },
+    {
+      "signal_type": "refund_assertion",
+      "note_record_id": "notes:line:5",
+      "line_number": 5,
+      "tag": "done",
+      "merchant": "ADOBE *CREATIVE CL",
+      "client": null,
+      "status": "done",
+      "date_hint": "feb 14",
+      "amount_hint": "~$40",
+      "text": "[done] adobe plan downgraded feb 14, refund came through (~$40)"
+    },
+    {
+      "signal_type": "refund_assertion",
+      "note_record_id": "notes:line:6",
+      "line_number": 6,
+      "tag": "done",
+      "merchant": "STAPLES #0312",
+      "client": null,
+      "status": "done",
+      "date_hint": "mar 14",
+      "amount_hint": null,
+      "text": "[done] returned the toner cartridge to staples, refund came through mar 14"
+    },
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:7",
+      "line_number": 7,
+      "tag": "done",
+      "merchant": null,
+      "client": "BRIGHTPATH MARKETING",
+      "status": "paid",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "[done] brightpath q1 invoices all sent and paid"
+    },
+    {
+      "signal_type": "expense_exception",
+      "note_record_id": "notes:line:9",
+      "line_number": 9,
+      "tag": "bullet",
+      "merchant": "PETCO #4521",
+      "client": null,
+      "status": "personal",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "- the petco charge was dog food for baxter lol, used business card by accident"
+    },
+    {
+      "signal_type": "expense_exception",
+      "note_record_id": "notes:line:10",
+      "line_number": 10,
+      "tag": "bullet",
+      "merchant": "NETFLIX.COM",
+      "client": null,
+      "status": "personal",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "- netflix is also on this card.. need to move that to my personal one"
+    }
+  ],
+  "verification_results": [
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:3",
+      "entity": "GREENLOOP TECHNOLOGIES",
+      "expected_status": "outstanding",
+      "result": "match",
+      "confidence": "medium",
+      "matched_record_ids": [
+        "invoice:row:6",
+        "invoice:row:9"
+      ],
+      "details": {
+        "paid_count": 1,
+        "unpaid_count": 1
+      }
+    },
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:4",
+      "entity": "ATELIER NOMADE",
+      "expected_status": "outstanding",
+      "result": "match",
+      "confidence": "medium",
+      "matched_record_ids": [
+        "invoice:row:10"
+      ],
+      "details": {
+        "paid_count": 0,
+        "unpaid_count": 1
+      }
+    },
+    {
+      "signal_type": "refund_assertion",
+      "note_record_id": "notes:line:5",
+      "entity": "ADOBE *CREATIVE CL",
+      "result": "match",
+      "confidence": "high",
+      "matched_record_ids": [
+        "statement:TXN-0214-001"
+      ],
+      "details": {
+        "date_hint": "feb 14",
+        "amount_hint": "~$40"
+      }
+    },
+    {
+      "signal_type": "refund_assertion",
+      "note_record_id": "notes:line:6",
+      "entity": "STAPLES #0312",
+      "result": "match",
+      "confidence": "medium",
+      "matched_record_ids": [
+        "statement:TXN-0314-001"
+      ],
+      "details": {
+        "date_hint": "mar 14",
+        "amount_hint": null
+      }
+    },
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:7",
+      "entity": "BRIGHTPATH MARKETING",
+      "expected_status": "paid",
+      "result": "match",
+      "confidence": "high",
+      "matched_record_ids": [
+        "invoice:row:2",
+        "invoice:row:4",
+        "invoice:row:7"
+      ],
+      "details": {
+        "paid_count": 3,
+        "unpaid_count": 0
+      }
+    },
+    {
+      "signal_type": "expense_exception",
+      "note_record_id": "notes:line:9",
+      "entity": "PETCO #4521",
+      "result": "match",
+      "confidence": "medium",
+      "matched_record_ids": [
+        "statement:TXN-0123-001"
+      ],
+      "details": "personal-card exception check against statement expenses"
+    },
+    {
+      "signal_type": "expense_exception",
+      "note_record_id": "notes:line:10",
+      "entity": "NETFLIX.COM",
+      "result": "match",
+      "confidence": "medium",
+      "matched_record_ids": [
+        "statement:TXN-0110-001",
+        "statement:TXN-0210-001",
+        "statement:TXN-0310-001"
+      ],
+      "details": "personal-card exception check against statement expenses"
+    }
+  ]
+}
