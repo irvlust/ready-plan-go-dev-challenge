@@ -11,6 +11,11 @@ const drilldownPanelEl = document.getElementById("drilldownPanel");
 const drilldownTitleEl = document.getElementById("drilldownTitle");
 const drilldownMetaEl = document.getElementById("drilldownMeta");
 const drilldownContentEl = document.getElementById("drilldownContent");
+const configuredApiBase = window.APP_CONFIG?.apiBaseUrl || "http://127.0.0.1:8000";
+
+if (!apiBaseInput.value.trim()) {
+  apiBaseInput.value = configuredApiBase;
+}
 
 function statusClass(value) {
   return value === "ok" ? "pill ok" : "pill review";

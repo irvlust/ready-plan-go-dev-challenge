@@ -19,6 +19,7 @@ dependencies = [
 
 [project.scripts]
 rpg = "rpg_backend.cli.main:main"
+rpg-api = "rpg_backend.api_server:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/rpg_backend"]
