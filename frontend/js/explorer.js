@@ -6,6 +6,11 @@ const filenameEl = document.getElementById("filename");
 const contentEl = document.getElementById("artifactContent");
 const statusEl = document.getElementById("status");
 const loadBtn = document.getElementById("loadArtifact");
+const configuredApiBase = window.APP_CONFIG?.apiBaseUrl || "http://127.0.0.1:8000";
+
+if (!apiBaseInput.value.trim()) {
+  apiBaseInput.value = configuredApiBase;
+}
 
 let manifest = null;
 

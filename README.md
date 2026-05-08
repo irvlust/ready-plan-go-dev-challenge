@@ -105,7 +105,8 @@ This generates/refreshes artifacts under `../artifacts`.
 From `backend/`:
 
 ```bash
-UV_CACHE_DIR=../.uv-cache uv run uvicorn rpg_backend.api_app:app --host 127.0.0.1 --port 8000
+cp .env.example .env
+UV_CACHE_DIR=../.uv-cache uv run rpg-api
 ```
 
 Optional pipeline trigger via API (assumes backend api is running):
@@ -117,7 +118,7 @@ curl -X POST http://127.0.0.1:8000/api/run-all
 Optional: set `RPG_PROJECT_ROOT` if starting from a non-standard working directory.
 
 ```bash
-RPG_PROJECT_ROOT=/absolute/path/to/ready-plan-go-dev-challenge UV_CACHE_DIR=../.uv-cache uv run uvicorn rpg_backend.api_app:app --host 127.0.0.1 --port 8000
+RPG_PROJECT_ROOT=/absolute/path/to/ready-plan-go-dev-challenge UV_CACHE_DIR=../.uv-cache uv run rpg-api
 ```
 
 ### 4. Run frontend
@@ -127,6 +128,10 @@ From `frontend/`:
 ```bash
 uv run python -m http.server 4173
 ```
+
+If backend API host/port changes, update:
+
+`frontend/config.js` (`window.APP_CONFIG.apiBaseUrl`)
 
 Open:
 

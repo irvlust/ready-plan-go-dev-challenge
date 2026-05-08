@@ -13,7 +13,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0103-001"
       },
       "metadata": {
@@ -43,7 +43,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0106-001"
       },
       "metadata": {
@@ -73,7 +73,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0106-001:2"
       },
       "metadata": {
@@ -103,7 +103,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0106-002"
       },
       "metadata": {
@@ -133,7 +133,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0110-001"
       },
       "metadata": {
@@ -163,7 +163,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0115-001"
       },
       "metadata": {
@@ -193,7 +193,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0115-002"
       },
       "metadata": {
@@ -223,7 +223,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0118-001"
       },
       "metadata": {
@@ -253,7 +253,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0123-001"
       },
       "metadata": {
@@ -283,7 +283,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0125-001"
       },
       "metadata": {
@@ -313,7 +313,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0128-001"
       },
       "metadata": {
@@ -343,7 +343,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0131-001"
       },
       "metadata": {
@@ -373,7 +373,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0203-001"
       },
       "metadata": {
@@ -403,7 +403,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0206-001"
       },
       "metadata": {
@@ -433,7 +433,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0206-002"
       },
       "metadata": {
@@ -463,7 +463,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0210-001"
       },
       "metadata": {
@@ -493,7 +493,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0210-002"
       },
       "metadata": {
@@ -523,7 +523,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0214-001"
       },
       "metadata": {
@@ -553,7 +553,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0215-001"
       },
       "metadata": {
@@ -583,7 +583,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0215-001:2"
       },
       "metadata": {
@@ -613,7 +613,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0218-001"
       },
       "metadata": {
@@ -643,7 +643,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0222-001"
       },
       "metadata": {
@@ -673,7 +673,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0224-001"
       },
       "metadata": {
@@ -703,7 +703,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0227-001"
       },
       "metadata": {
@@ -733,7 +733,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0303-001"
       },
       "metadata": {
@@ -763,7 +763,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0306-001"
       },
       "metadata": {
@@ -793,7 +793,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0306-002"
       },
       "metadata": {
@@ -823,7 +823,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0310-001"
       },
       "metadata": {
@@ -853,7 +853,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0310-002"
       },
       "metadata": {
@@ -883,7 +883,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0310-002:2"
       },
       "metadata": {
@@ -913,7 +913,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0312-001"
       },
       "metadata": {
@@ -943,7 +943,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0314-001"
       },
       "metadata": {
@@ -973,7 +973,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0315-001"
       },
       "metadata": {
@@ -1003,7 +1003,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0318-001"
       },
       "metadata": {
@@ -1033,7 +1033,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0322-001"
       },
       "metadata": {
@@ -1063,7 +1063,7 @@
       "confidence": 0.9,
       "provenance": {
         "source_type": "card_statement",
-        "source_file": "../given_data/shoebox/Visa_Statement_Q12025.pdf",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/Visa_Statement_Q12025.pdf",
         "source_record_id": "statement:TXN-0328-001"
       },
       "metadata": {
@@ -1093,7 +1093,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:2"
       },
       "metadata": {
@@ -1124,7 +1124,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:3"
       },
       "metadata": {
@@ -1155,7 +1155,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:4"
       },
       "metadata": {
@@ -1186,7 +1186,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:5"
       },
       "metadata": {
@@ -1217,7 +1217,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:6"
       },
       "metadata": {
@@ -1248,7 +1248,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:7"
       },
       "metadata": {
@@ -1279,7 +1279,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:8"
       },
       "metadata": {
@@ -1310,7 +1310,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:9"
       },
       "metadata": {
@@ -1341,7 +1341,7 @@
       "confidence": 0.98,
       "provenance": {
         "source_type": "invoice_spreadsheet",
-        "source_file": "../given_data/shoebox/invoices.xlsx",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
         "source_record_id": "invoice:row:10"
       },
       "metadata": {
@@ -1372,7 +1372,7 @@
       "confidence": 0.8,
       "provenance": {
         "source_type": "receipt_image",
-        "source_file": "../given_data/shoebox/receipts/beg.png",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/beg.png",
         "source_record_id": "receipt:beg.png"
       },
       "metadata": {
@@ -1405,7 +1405,7 @@
       "confidence": 0.8,
       "provenance": {
         "source_type": "receipt_image",
-        "source_file": "../given_data/shoebox/receipts/parking.jpeg",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/parking.jpeg",
         "source_record_id": "receipt:parking.jpeg"
       },
       "metadata": {
@@ -1438,7 +1438,7 @@
       "confidence": 0.8,
       "provenance": {
         "source_type": "receipt_image",
-        "source_file": "../given_data/shoebox/receipts/pharmacy.png",
+        "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/pharmacy.png",
         "source_record_id": "receipt:pharmacy.png"
       },
       "metadata": {
