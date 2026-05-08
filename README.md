@@ -29,8 +29,8 @@ Backend capabilities:
 Frontend capabilities:
 
 - Overview page with a human-readable summary table
-- Clickable `review` statuses that drill into only contributing records
-- Artifact explorer page for raw JSON inspection
+- Clickable `review` statuses that drill into only contributing records (useful for debugging)
+- Artifact explorer page for raw JSON inspection (useful for debugging)
 
 Tests:
 
