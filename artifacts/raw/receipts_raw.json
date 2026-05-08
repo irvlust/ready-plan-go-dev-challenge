@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "generated_at": "2026-05-08T15:43:26.507424+00:00",
   "records": [
     {
       "record_id": "receipt:artsupplies.jpeg",
       "source_type": "receipt_image",
-      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/artsupplies.jpeg",
+      "source_file": "../given_data/shoebox/receipts/artsupplies.jpeg",
       "raw_date_text": null,
       "raw_description": "ees",
       "raw_amount_text": null,
@@ -21,7 +21,7 @@
     {
       "record_id": "receipt:beg.png",
       "source_type": "receipt_image",
-      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/beg.png",
+      "source_file": "../given_data/shoebox/receipts/beg.png",
       "raw_date_text": "22/01/2025",
       "raw_description": "BUREAU EN GROS",
       "raw_amount_text": "40.80",
@@ -38,7 +38,7 @@
     {
       "record_id": "receipt:chat_gpt.jpg",
       "source_type": "receipt_image",
-      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/chat_gpt.jpg",
+      "source_file": "../given_data/shoebox/receipts/chat_gpt.jpg",
       "raw_date_text": null,
       "raw_description": "chat_gpt",
       "raw_amount_text": null,
@@ -55,7 +55,7 @@
     {
       "record_id": "receipt:parking.jpeg",
       "source_type": "receipt_image",
-      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/parking.jpeg",
+      "source_file": "../given_data/shoebox/receipts/parking.jpeg",
       "raw_date_text": "05/02/2025",
       "raw_description": "**STATIONNEMENT CENTRAL**",
       "raw_amount_text": "12.00",
@@ -72,7 +72,7 @@
     {
       "record_id": "receipt:pharmacy.png",
       "source_type": "receipt_image",
-      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/receipts/pharmacy.png",
+      "source_file": "../given_data/shoebox/receipts/pharmacy.png",
       "raw_date_text": "20/03/2025",
       "raw_description": "JEAN COUTU",
       "raw_amount_text": "14.94",

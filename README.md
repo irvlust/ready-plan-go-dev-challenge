@@ -75,7 +75,7 @@ Day 1 plan:
 
 Day 2 plan:
 
-- ~25%: documentation, test execution, and cross-checking key behaviors end-to-end
+- ~50%: documentation, test execution, and cross-checking key behaviors end-to-end (fixing little things)
 - Remaining time:
   - unresolved problem-solving and hardening on items that did not converge on Day 1 (for example OCR edge cases, reconciliation edge handling, and review-path clarity), or
   - just call it a day
