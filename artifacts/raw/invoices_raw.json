@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "records": [
+    {
+      "record_id": "invoice:row:2",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "1/5/2025",
+      "raw_description": "BrightPath Marketing | Social media graphics -- January",
+      "raw_amount_text": "3500.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "BrightPath Marketing",
+        "description": "Social media graphics -- January",
+        "date_paid_text": "Jan 18, 25"
+      }
+    },
+    {
+      "record_id": "invoice:row:3",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "1/12/2025",
+      "raw_description": "Nonna's Kitchen | Menu redesign -- first installment",
+      "raw_amount_text": "600.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "Nonna's Kitchen",
+        "description": "Menu redesign -- first installment",
+        "date_paid_text": "Jan 30 2025"
+      }
+    },
+    {
+      "record_id": "invoice:row:4",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "2/3/2025",
+      "raw_description": "BrightPath Marketing | Social media graphics -- Feb",
+      "raw_amount_text": "3500.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "BrightPath Marketing",
+        "description": "Social media graphics -- Feb",
+        "date_paid_text": "February 15, 2025"
+      }
+    },
+    {
+      "record_id": "invoice:row:5",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "2/14/2025",
+      "raw_description": "Nonna's Kitchen | Menu redesign -- final installment",
+      "raw_amount_text": "600.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "Nonna's Kitchen",
+        "description": "Menu redesign -- final installment",
+        "date_paid_text": "Mar 1, 2025"
+      }
+    },
+    {
+      "record_id": "invoice:row:6",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "2/20/2025",
+      "raw_description": "GreenLoop Technologies | Landing page redesign -- milestone 1",
+      "raw_amount_text": "1750.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "GreenLoop Technologies",
+        "description": "Landing page redesign -- milestone 1",
+        "date_paid_text": "Mar 5, 2025"
+      }
+    },
+    {
+      "record_id": "invoice:row:7",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "3/4/2025",
+      "raw_description": "BrightPath Marketing | Social media graphics -- March",
+      "raw_amount_text": "3500.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "BrightPath Marketing",
+        "description": "Social media graphics -- March",
+        "date_paid_text": "Mar 17, 2025"
+      }
+    },
+    {
+      "record_id": "invoice:row:8",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "3/18/25",
+      "raw_description": "Bloom & Co | Logo design",
+      "raw_amount_text": "800.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "Bloom & Co",
+        "description": "Logo design",
+        "date_paid_text": "Mar 28 - 2025"
+      }
+    },
+    {
+      "record_id": "invoice:row:9",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "3/15/25",
+      "raw_description": "GreenLoop Technologies | Landing page redesign -- milestone 2",
+      "raw_amount_text": "1750.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "GreenLoop Technologies",
+        "description": "Landing page redesign -- milestone 2",
+        "date_paid_text": null
+      }
+    },
+    {
+      "record_id": "invoice:row:10",
+      "source_type": "invoice_spreadsheet",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/invoices.xlsx",
+      "raw_date_text": "3/22/25",
+      "raw_description": "Atelier Nomade | Brand identity package",
+      "raw_amount_text": "1500.0",
+      "raw_currency": "CAD",
+      "raw_text": null,
+      "metadata": {
+        "client": "Atelier Nomade",
+        "description": "Brand identity package",
+        "date_paid_text": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-05-08T14:51:46.796463+00:00",
+  "input_records": 50,
+  "normalized_records": 48,
+  "dropped_records": [
+    "receipt:artsupplies.jpeg",
+    "receipt:chat_gpt.jpg"
+  ],
+  "classifications": {
+    "business": 41,
+    "personal": 4,
+    "unknown": 0,
+    "needs_review": 3
+  }
+}

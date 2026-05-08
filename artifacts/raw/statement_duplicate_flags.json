@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "exact_duplicate_groups": [
+    {
+      "duplicate_type": "exact_duplicate",
+      "severity": "warning",
+      "txn_id": "TXN-0106-001",
+      "raw_date_text": "Jan 06",
+      "raw_description": "ADOBE *CREATIVE CL",
+      "raw_amount_text": "$74.99",
+      "record_ids": [
+        "statement:TXN-0106-001",
+        "statement:TXN-0106-001:2"
+      ],
+      "count": 2
+    },
+    {
+      "duplicate_type": "exact_duplicate",
+      "severity": "warning",
+      "txn_id": "TXN-0215-001",
+      "raw_date_text": "Feb 15",
+      "raw_description": "SHOPIFY* 1234567",
+      "raw_amount_text": "$39.00",
+      "record_ids": [
+        "statement:TXN-0215-001",
+        "statement:TXN-0215-001:2"
+      ],
+      "count": 2
+    },
+    {
+      "duplicate_type": "exact_duplicate",
+      "severity": "warning",
+      "txn_id": "TXN-0310-002",
+      "raw_date_text": "Mar 10",
+      "raw_description": "VRBO COWORKING MTL",
+      "raw_amount_text": "$35.00",
+      "record_ids": [
+        "statement:TXN-0310-002",
+        "statement:TXN-0310-002:2"
+      ],
+      "count": 2
+    }
+  ],
+  "id_collision_groups": [],
+  "summary": {
+    "exact_duplicate_groups": 3,
+    "exact_duplicate_records": 6,
+    "id_collision_groups": 0,
+    "id_collision_records": 0
+  }
+}

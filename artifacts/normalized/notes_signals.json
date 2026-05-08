@@ -1,0 +1,88 @@
+{
+  "records": [
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:3",
+      "line_number": 3,
+      "tag": "todo",
+      "merchant": null,
+      "client": "GREENLOOP TECHNOLOGIES",
+      "status": "outstanding",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "[todo] greenloop still hasn't paid invoice 2 \u2014 follow up"
+    },
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:4",
+      "line_number": 4,
+      "tag": "todo",
+      "merchant": null,
+      "client": "ATELIER NOMADE",
+      "status": "outstanding",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "[todo] atelier nomade invoice still outstanding \u2014 they said early may.."
+    },
+    {
+      "signal_type": "refund_assertion",
+      "note_record_id": "notes:line:5",
+      "line_number": 5,
+      "tag": "done",
+      "merchant": "ADOBE *CREATIVE CL",
+      "client": null,
+      "status": "done",
+      "date_hint": "feb 14",
+      "amount_hint": "~$40",
+      "text": "[done] adobe plan downgraded feb 14, refund came through (~$40)"
+    },
+    {
+      "signal_type": "refund_assertion",
+      "note_record_id": "notes:line:6",
+      "line_number": 6,
+      "tag": "done",
+      "merchant": "STAPLES #0312",
+      "client": null,
+      "status": "done",
+      "date_hint": "mar 14",
+      "amount_hint": null,
+      "text": "[done] returned the toner cartridge to staples, refund came through mar 14"
+    },
+    {
+      "signal_type": "invoice_status",
+      "note_record_id": "notes:line:7",
+      "line_number": 7,
+      "tag": "done",
+      "merchant": null,
+      "client": "BRIGHTPATH MARKETING",
+      "status": "paid",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "[done] brightpath q1 invoices all sent and paid"
+    },
+    {
+      "signal_type": "expense_exception",
+      "note_record_id": "notes:line:9",
+      "line_number": 9,
+      "tag": "bullet",
+      "merchant": "PETCO #4521",
+      "client": null,
+      "status": "personal",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "- the petco charge was dog food for baxter lol, used business card by accident"
+    },
+    {
+      "signal_type": "expense_exception",
+      "note_record_id": "notes:line:10",
+      "line_number": 10,
+      "tag": "bullet",
+      "merchant": "NETFLIX.COM",
+      "client": null,
+      "status": "personal",
+      "date_hint": null,
+      "amount_hint": null,
+      "text": "- netflix is also on this card.. need to move that to my personal one"
+    }
+  ]
+}

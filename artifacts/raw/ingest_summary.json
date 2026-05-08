@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "sources": {
+    "statement_records": 36,
+    "invoice_records": 9,
+    "note_records": 15,
+    "receipt_records": 5
+  },
+  "total_records": 65,
+  "artifacts": {
+    "statement": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/artifacts/raw/statement_raw.json",
+    "statement_duplicate_flags": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/artifacts/raw/statement_duplicate_flags.json",
+    "invoices": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/artifacts/raw/invoices_raw.json",
+    "notes": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/artifacts/raw/notes_raw.json",
+    "receipts": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/artifacts/raw/receipts_raw.json"
+  },
+  "data_quality": {
+    "exact_duplicate_groups": 3,
+    "exact_duplicate_records": 6,
+    "id_collision_groups": 0,
+    "id_collision_records": 0
+  }
+}

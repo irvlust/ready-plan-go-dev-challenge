@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-05-08T14:51:46.792970+00:00",
+  "records": [
+    {
+      "record_id": "notes:line:1",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "== q1 freelance notes ==",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "== q1 freelance notes ==",
+      "metadata": {
+        "line_number": 1,
+        "tag": "note"
+      }
+    },
+    {
+      "record_id": "notes:line:3",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "[todo] greenloop still hasn't paid invoice 2 \u2014 follow up",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "[todo] greenloop still hasn't paid invoice 2 \u2014 follow up",
+      "metadata": {
+        "line_number": 3,
+        "tag": "todo"
+      }
+    },
+    {
+      "record_id": "notes:line:4",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "[todo] atelier nomade invoice still outstanding \u2014 they said early may..",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "[todo] atelier nomade invoice still outstanding \u2014 they said early may..",
+      "metadata": {
+        "line_number": 4,
+        "tag": "todo"
+      }
+    },
+    {
+      "record_id": "notes:line:5",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "[done] adobe plan downgraded feb 14, refund came through (~$40)",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "[done] adobe plan downgraded feb 14, refund came through (~$40)",
+      "metadata": {
+        "line_number": 5,
+        "tag": "done"
+      }
+    },
+    {
+      "record_id": "notes:line:6",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "[done] returned the toner cartridge to staples, refund came through mar 14",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "[done] returned the toner cartridge to staples, refund came through mar 14",
+      "metadata": {
+        "line_number": 6,
+        "tag": "done"
+      }
+    },
+    {
+      "record_id": "notes:line:7",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "[done] brightpath q1 invoices all sent and paid",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "[done] brightpath q1 invoices all sent and paid",
+      "metadata": {
+        "line_number": 7,
+        "tag": "done"
+      }
+    },
+    {
+      "record_id": "notes:line:9",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- the petco charge was dog food for baxter lol, used business card by accident",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- the petco charge was dog food for baxter lol, used business card by accident",
+      "metadata": {
+        "line_number": 9,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:10",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- netflix is also on this card.. need to move that to my personal one",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- netflix is also on this card.. need to move that to my personal one",
+      "metadata": {
+        "line_number": 10,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:11",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- receipts of cash purchases are in the receipts/ folder",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- receipts of cash purchases are in the receipts/ folder",
+      "metadata": {
+        "line_number": 11,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:13",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "random:",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "random:",
+      "metadata": {
+        "line_number": 13,
+        "tag": "note"
+      }
+    },
+    {
+      "record_id": "notes:line:14",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- lady from nonna's kitchen mentioned she might need new signage in q2, follow up",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- lady from nonna's kitchen mentioned she might need new signage in q2, follow up",
+      "metadata": {
+        "line_number": 14,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:15",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- need to figure out if my home office qualifies for a deduction this year",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- need to figure out if my home office qualifies for a deduction this year",
+      "metadata": {
+        "line_number": 15,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:16",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- reminder: renew business registration before june",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- reminder: renew business registration before june",
+      "metadata": {
+        "line_number": 16,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:17",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- wish i could just throw my business docs at something and get answers",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- wish i could just throw my business docs at something and get answers",
+      "metadata": {
+        "line_number": 17,
+        "tag": "bullet"
+      }
+    },
+    {
+      "record_id": "notes:line:18",
+      "source_type": "notes",
+      "source_file": "/Users/irvlustigman/Projects/ready-plan-go-dev-challenge/given_data/shoebox/notes.txt",
+      "raw_date_text": null,
+      "raw_description": "- mike from greenloop asked if i do motion graphics \u2014 could be a good upsell?",
+      "raw_amount_text": null,
+      "raw_currency": null,
+      "raw_text": "- mike from greenloop asked if i do motion graphics \u2014 could be a good upsell?",
+      "metadata": {
+        "line_number": 18,
+        "tag": "bullet"
+      }
+    }
+  ]
+}

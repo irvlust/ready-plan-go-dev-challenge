@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Challenge Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>RPG Challenge Dashboard</h1>
+      <nav>
+        <a href="./index.html" class="active">Overview</a>
+        <a href="./explorer.html">Artifact Explorer</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="api-config">
+        <label for="apiBase">API Base URL</label>
+        <input id="apiBase" type="text" value="http://127.0.0.1:8000" />
+        <button id="loadOverview">Load Overview</button>
+      </section>
+
+      <section id="status" class="status"></section>
+
+      <section class="card">
+        <h2 id="summaryTitle">Freelancer Financial Summary</h2>
+        <p id="summaryMeta" class="meta"></p>
+        <div id="summaryTableWrap"></div>
+        <h3>Notes</h3>
+        <ul id="summaryNotes"></ul>
+      </section>
+
+      <section class="card" id="drilldownPanel" hidden>
+        <h2 id="drilldownTitle">Review Details</h2>
+        <p id="drilldownMeta" class="meta"></p>
+        <pre id="drilldownContent" class="json"></pre>
+      </section>
+    </main>
+
+    <script src="./js/overview.js" type="module"></script>
+  </body>
+</html>
