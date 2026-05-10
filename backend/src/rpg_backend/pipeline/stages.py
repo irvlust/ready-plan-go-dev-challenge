@@ -129,6 +129,12 @@ def ingest(*, project_root: Path, output_dir: Path) -> StageResult:
     dump_json(raw_dir / "receipts_raw.json", {"generated_at": generated_at, "records": receipt_records})
 
     total_records = len(statement_records) + len(invoice_records) + len(note_records) + len(receipt_records)
+    fallback_attempted_count = sum(
+        1 for r in receipt_records if isinstance(r.metadata, dict) and r.metadata.get("fallback_attempted")
+    )
+    fallback_success_count = sum(
+        1 for r in receipt_records if isinstance(r.metadata, dict) and r.metadata.get("fallback_ok")
+    )
     summary = {
         "generated_at": generated_at,
         "sources": {
@@ -146,6 +152,11 @@ def ingest(*, project_root: Path, output_dir: Path) -> StageResult:
             "receipts": str(raw_dir / "receipts_raw.json"),
         },
         "data_quality": statement_dupes["summary"],
+        "ocr_fallback": {
+            "attempted_count": fallback_attempted_count,
+            "success_count": fallback_success_count,
+            "failed_count": fallback_attempted_count - fallback_success_count,
+        },
     }
     dump_json(raw_dir / "ingest_summary.json", summary)
 
@@ -216,6 +227,13 @@ def normalize(*, output_dir: Path) -> StageResult:
                 }
                 for s in hints.note_signals
             ]
+        },
+    )
+    dump_json(
+        normalized_dir / "notes_llm_debug.json",
+        {
+            "enabled": hints.llm_debug is not None,
+            "debug": hints.llm_debug,
         },
     )
     dump_json(normalized_dir / "normalize_summary.json", summary)

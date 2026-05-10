@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-08T16:06:55.398168+00:00",
+  "generated_at": "2026-05-10T00:07:13.820586+00:00",
   "records": [
     {
       "record_id": "receipt:artsupplies.jpeg",
@@ -15,7 +15,19 @@
         "ocr_ok": true,
         "ocr_error": null,
         "ocr_pass": "heavy:variant_3",
-        "ocr_quality_score": 1
+        "ocr_quality_score": 1,
+        "fallback_attempted": false,
+        "fallback_provider": null,
+        "fallback_ok": false,
+        "fallback_error": null,
+        "fallback_confidence": null,
+        "fallback_raw_amount_text": null,
+        "fallback_raw_date_text": null,
+        "fallback_raw_description": null,
+        "fallback_raw_text": null,
+        "raw_date_text": null,
+        "raw_amount_text": null,
+        "raw_description": "ees"
       }
     },
     {
@@ -32,7 +44,19 @@
         "ocr_ok": true,
         "ocr_error": null,
         "ocr_pass": "light",
-        "ocr_quality_score": 6
+        "ocr_quality_score": 6,
+        "fallback_attempted": false,
+        "fallback_provider": null,
+        "fallback_ok": false,
+        "fallback_error": null,
+        "fallback_confidence": null,
+        "fallback_raw_amount_text": null,
+        "fallback_raw_date_text": null,
+        "fallback_raw_description": null,
+        "fallback_raw_text": null,
+        "raw_date_text": "22/01/2025",
+        "raw_amount_text": "40.80",
+        "raw_description": "BUREAU EN GROS"
       }
     },
     {
@@ -49,7 +73,19 @@
         "ocr_ok": true,
         "ocr_error": null,
         "ocr_pass": "heavy:variant_1",
-        "ocr_quality_score": 0
+        "ocr_quality_score": 0,
+        "fallback_attempted": false,
+        "fallback_provider": null,
+        "fallback_ok": false,
+        "fallback_error": null,
+        "fallback_confidence": null,
+        "fallback_raw_amount_text": null,
+        "fallback_raw_date_text": null,
+        "fallback_raw_description": null,
+        "fallback_raw_text": null,
+        "raw_date_text": null,
+        "raw_amount_text": null,
+        "raw_description": "chat_gpt"
       }
     },
     {
@@ -66,7 +102,19 @@
         "ocr_ok": true,
         "ocr_error": null,
         "ocr_pass": "light",
-        "ocr_quality_score": 4
+        "ocr_quality_score": 4,
+        "fallback_attempted": false,
+        "fallback_provider": null,
+        "fallback_ok": false,
+        "fallback_error": null,
+        "fallback_confidence": null,
+        "fallback_raw_amount_text": null,
+        "fallback_raw_date_text": null,
+        "fallback_raw_description": null,
+        "fallback_raw_text": null,
+        "raw_date_text": "05/02/2025",
+        "raw_amount_text": "12.00",
+        "raw_description": "**STATIONNEMENT CENTRAL**"
       }
     },
     {
@@ -83,7 +131,19 @@
         "ocr_ok": true,
         "ocr_error": null,
         "ocr_pass": "light",
-        "ocr_quality_score": 6
+        "ocr_quality_score": 6,
+        "fallback_attempted": false,
+        "fallback_provider": null,
+        "fallback_ok": false,
+        "fallback_error": null,
+        "fallback_confidence": null,
+        "fallback_raw_amount_text": null,
+        "fallback_raw_date_text": null,
+        "fallback_raw_description": null,
+        "fallback_raw_text": null,
+        "raw_date_text": "20/03/2025",
+        "raw_amount_text": "14.94",
+        "raw_description": "JEAN COUTU"
       }
     }
   ]

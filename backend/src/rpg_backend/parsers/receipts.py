@@ -10,6 +10,7 @@ from PIL import Image, ImageEnhance, ImageOps
 
 from rpg_backend.models.core import SourceType
 from rpg_backend.models.raw import RawParsedRecord
+from rpg_backend.parsers.ocr_fallback_qwen import extract_with_qwen, provider_enabled, should_attempt_fallback
 
 SUPPORTED_EXTENSIONS = {".png", ".jpg", ".jpeg"}
 
@@ -182,6 +183,46 @@ def parse_receipts_with_ocr(receipts_dir: Path, ocr_engine: OcrEngine | None = N
                     date_text = heavy_date
                     pass_used = heavy_label
 
+        fallback_attempted = False
+        fallback_ok = False
+        fallback_error = None
+        fallback_provider = None
+        fallback_confidence = None
+        fallback_raw_amount_text = None
+        fallback_raw_date_text = None
+        fallback_raw_description = None
+        fallback_raw_text = None
+
+        if provider_enabled() and should_attempt_fallback(
+            quality_score=_text_quality_score(text),
+            amount_text=amount_text,
+            date_text=date_text,
+        ):
+            fallback_attempted = True
+            fallback_provider = "qwen_vl"
+            fallback = extract_with_qwen(path)
+            fallback_ok = fallback.ok
+            fallback_error = fallback.error
+            fallback_confidence = fallback.confidence
+            fallback_raw_amount_text = fallback.amount_text
+            fallback_raw_date_text = fallback.date_text
+            fallback_raw_description = fallback.description
+            fallback_raw_text = fallback.raw_text
+
+            if fallback.ok:
+                if amount_text is None and fallback.amount_text is not None:
+                    amount_text = fallback.amount_text
+                if date_text is None and fallback.date_text is not None:
+                    date_text = fallback.date_text
+                if date_text is None and fallback.raw_text:
+                    date_text = _extract_date_from_text(fallback.raw_text)
+                if first_line.lower() == path.stem.lower() and fallback.description:
+                    first_line = fallback.description
+                elif len(first_line.strip()) <= 3 and fallback.description:
+                    first_line = fallback.description
+                if fallback.raw_text and (not text.strip() or _text_quality_score(text) <= fallback.quality_score):
+                    text = fallback.raw_text
+
         records.append(
             RawParsedRecord(
                 record_id=f"receipt:{path.name}",
@@ -198,6 +239,18 @@ def parse_receipts_with_ocr(receipts_dir: Path, ocr_engine: OcrEngine | None = N
                     "ocr_error": ocr_result.error,
                     "ocr_pass": pass_used,
                     "ocr_quality_score": _text_quality_score(text),
+                    "fallback_attempted": fallback_attempted,
+                    "fallback_provider": fallback_provider,
+                    "fallback_ok": fallback_ok,
+                    "fallback_error": fallback_error,
+                    "fallback_confidence": fallback_confidence,
+                    "fallback_raw_amount_text": fallback_raw_amount_text,
+                    "fallback_raw_date_text": fallback_raw_date_text,
+                    "fallback_raw_description": fallback_raw_description,
+                    "fallback_raw_text": fallback_raw_text,
+                    "raw_date_text": date_text,
+                    "raw_amount_text": amount_text,
+                    "raw_description": first_line,
                 },
             )
         )
