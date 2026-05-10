@@ -25,6 +25,7 @@ ARTIFACT_FILES = {
     "normalized": [
         "normalized_records.json",
         "notes_signals.json",
+        "notes_llm_debug.json",
         "normalize_summary.json",
     ],
     "reconciled": [
@@ -143,6 +144,8 @@ def create_app() -> FastAPI:
             elif classification == "personal":
                 personal_expense_total += abs_amount
 
+        business_expense_total_including_receipts = business_expense_total + potential_business_expense_total
+
         verification_results = reconcile_output.get("verification_results", [])
         vr_match_count = sum(1 for row in verification_results if row.get("result") == "match")
         vr_total_count = len(verification_results)
@@ -153,7 +156,7 @@ def create_app() -> FastAPI:
         unresolved_receipts = [
             r
             for r in raw_receipts
-            if not r.get("raw_amount_text") or not r.get("raw_date_text")
+            if not r.get("raw_amount_text")
         ]
         exact_duplicate_groups = dupe_flags.get("exact_duplicate_groups", [])
         id_collision_groups = dupe_flags.get("id_collision_groups", [])
@@ -169,11 +172,11 @@ def create_app() -> FastAPI:
             {"metric": "Total Records Parsed", "value": ingest_summary.get("total_records"), "status": "ok"},
             {
                 "metric": "Business Expense Total (CAD)",
-                "value": f"{business_expense_total:.2f}",
+                "value": f"{business_expense_total_including_receipts:.2f}",
                 "status": "ok",
             },
             {
-                "metric": "Potential Business Expense Total (CAD)",
+                "metric": "Business Expense Receipts Total (CAD)",
                 "value": f"{potential_business_expense_total:.2f}",
                 "status": "review",
                 "drilldown_id": DRILLDOWN_IDS["potential_business_expense_total"],
@@ -236,7 +239,8 @@ def create_app() -> FastAPI:
             "rows": summary_rows,
             "notes": [
                 "Conservative classification mode in use.",
-                "Potential duplicates are preserved and flagged, not auto-deduplicated.",
+                "Potential duplicates are preserved and flagged, not auto-deduplicated (left in Business Expense Total).",
+                "Business Expense Total includes Business Expense Receipts",
                 "Invoice income total includes unpaid invoices.",
                 "Policy: unresolved receipts are those with missing OCR/parsing financial fields and are flagged for review.",
             ],
@@ -255,7 +259,7 @@ def create_app() -> FastAPI:
             total = sum(abs(Decimal(str(r["amount"]["value"]))) for r in records)
             return {
                 "drilldown_id": drilldown_id,
-                "metric": "Potential Business Expense Total (CAD)",
+                "metric": "Business Expense Receipts Total (CAD)",
                 "count": len(records),
                 "total": f"{total:.2f}",
                 "records": records,
@@ -312,7 +316,7 @@ def create_app() -> FastAPI:
 
         if drilldown_id == DRILLDOWN_IDS["unresolved_receipts"]:
             raw_receipts = load_json(paths.output_dir / "raw" / "receipts_raw.json").get("records", [])
-            records = [r for r in raw_receipts if not r.get("raw_amount_text") or not r.get("raw_date_text")]
+            records = [r for r in raw_receipts if not r.get("raw_amount_text")]
             return {
                 "drilldown_id": drilldown_id,
                 "metric": "Unresolved Receipts (OCR/Parsing)",

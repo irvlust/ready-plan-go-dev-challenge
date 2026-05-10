@@ -100,6 +100,60 @@ UV_CACHE_DIR=../.uv-cache uv run rpg --project-root .. run-all
 
 This generates/refreshes artifacts under `../artifacts`.
 
+### Optional: Ollama setup for Qwen OCR fallback
+
+If you want to enable the optional Qwen vision fallback for hard receipt OCR cases and/or text in notes:
+
+Install Ollama (macOS):
+
+```bash
+brew install ollama
+```
+
+Start Ollama:
+
+```bash
+ollama serve
+```
+
+Pull the model for OCR:
+
+```bash
+ollama pull qwen2.5vl:3b
+```
+
+Pull the model for Text:
+
+```bash
+ollama pull qwen2.5:3b-instruct
+```
+
+Quick check that Ollama is running:
+
+```bash
+curl http://127.0.0.1:11434/api/tags
+```
+
+Then set these in `backend/.env`:
+
+```env
+OCR_FALLBACK_PROVIDER=qwen_vl
+OCR_FALLBACK_THRESHOLD=2
+OLLAMA_BASE_URL=http://127.0.0.1:11434
+OLLAMA_MODEL=qwen2.5vl:3b
+OCR_FALLBACK_TIMEOUT_SEC=30
+```
+
+Optional notes LLM interpretation (disabled by default):
+
+```env
+NOTES_LLM_PROVIDER=ollama
+NOTES_OLLAMA_MODEL=qwen2.5:3b-instruct
+NOTES_LLM_MIN_CONFIDENCE=0.8
+NOTES_LLM_TIMEOUT_SEC=30
+NOTES_RULES_ENABLED=true
+```
+
 ### 3. Run API
 
 From `backend/`:

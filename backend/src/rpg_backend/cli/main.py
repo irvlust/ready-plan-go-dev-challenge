@@ -1,8 +1,14 @@
 from __future__ import annotations
 
 import argparse
+import itertools
+import sys
+import threading
+import time
 from pathlib import Path
+from typing import Callable
 
+from rpg_backend.config.env import load_env_defaults
 from rpg_backend.config.paths import ProjectPaths
 from rpg_backend.pipeline import stages
 
@@ -34,7 +40,36 @@ def _print_result(result: stages.StageResult) -> None:
         print(f"  artifact: {result.artifact_path}")
 
 
+def _run_with_spinner(label: str, fn: Callable[[], stages.StageResult]) -> stages.StageResult:
+    if not sys.stdout.isatty():
+        return fn()
+
+    stop = threading.Event()
+
+    def spin() -> None:
+        for ch in itertools.cycle("|/-\\"):
+            if stop.is_set():
+                return
+            print(f"\r{ch} {label}...", end="", flush=True)
+            time.sleep(0.1)
+
+    thread = threading.Thread(target=spin, daemon=True)
+    thread.start()
+    try:
+        result = fn()
+    finally:
+        stop.set()
+        thread.join(timeout=0.2)
+        print("\r", end="", flush=True)
+        print(" " * (len(label) + 6), end="", flush=True)
+        print("\r", end="", flush=True)
+    return result
+
+
 def main(argv: list[str] | None = None) -> int:
+    backend_root = Path(__file__).resolve().parents[3]
+    load_env_defaults(backend_root / ".env")
+
     parser = build_parser()
     args = parser.parse_args(argv)
 
@@ -57,10 +92,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "run-all":
-        _print_result(stages.ingest(project_root=paths.project_root, output_dir=paths.output_dir))
-        _print_result(stages.normalize(output_dir=paths.output_dir))
-        _print_result(stages.reconcile(output_dir=paths.output_dir))
-        _print_result(stages.report(output_dir=paths.output_dir))
+        _print_result(
+            _run_with_spinner(
+                "Running ingest",
+                lambda: stages.ingest(project_root=paths.project_root, output_dir=paths.output_dir),
+            )
+        )
+        _print_result(_run_with_spinner("Running normalize", lambda: stages.normalize(output_dir=paths.output_dir)))
+        _print_result(_run_with_spinner("Running reconcile", lambda: stages.reconcile(output_dir=paths.output_dir)))
+        _print_result(_run_with_spinner("Running report", lambda: stages.report(output_dir=paths.output_dir)))
         return 0
 
     parser.error(f"Unknown command: {args.command}")
